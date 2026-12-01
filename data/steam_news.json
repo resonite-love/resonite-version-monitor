@@ -1,7 +1,21 @@
 {
   "appid": 2519830,
-  "count": 195,
+  "count": 196,
   "newsitems": [
+    {
+      "gid": "1850460853001068",
+      "title": "2026.11.30.1384 - Video privacy, vertical videos, Snapper multi-item support",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853001068",
+      "is_external_url": true,
+      "author": "Frooxius",
+      "contents": "Hello everyone!\n\nGot another update, with a batch of goodies. Most of my week is still administrative stuff, AI policy and now again some more progress on IK, but there's a bunch of stuff from the creative day as well as additions from other team members!\n\nNotably snappers are more powerful now! You can also record vertical videos with the Streaming camera easily.\n\nIf you'd like to not appear in videos, there's now a privacy option that will exclude you from them!\n\nThe video recording is still under BETA, so beware of potential issues - please report them on GitHub if you run into them!\n\n[previewyoutube=mQ005TwfLyA;full][/previewyoutube]\n\n[h2]New Features:[/h2]\nAdded support for multi-item stacking to SnapTarget (creative day issue #7588)\n-- You can configure SnapTarget Capacity, which indicates how many items it'll accept (default 1 to preserve existing behavior)\n-- You can select one of multiple modes for handling capacity:\n--- CountAll - all children are considered for capacity, whether active or not. All snapped items will be active at the same time\n--- IgnoreInactive - any inactive Snappers are ignored for the count calculation - otherwise works same as CountAll\n--- DeactivateExiting - snapping a new item will de-activate previous item - only the last snapped item will be active. Taking an item out will re-activate the previous snapped target\n\n-  Added resolution settings to VideoCaptureSettings to control what resolution are videos recorded at\n-- This also affects the resolution of the camera preview & mirroring\n-- Note: Resolutions above 1080p can be heavy and produce choppy video - make sure to test them on your system\n- Added support for recording vertical videos to Streaming Camera\n-- Check the \"Vertical\" checkbox in the dialog before starting to record video\n-- You can also use this with streaming as this setting rotates the camera physically, but you'll have to mirror the captured output on your capture software\n-- Recorded videos are automatically flagged as vertical and should play as vertical appropriately\n\n- Added \"Hide me in videos\" Privacy setting\n-- When enabled, you will not be visible or audible in videos recorded with the in-game recording functionality\n-- You will still be visible and audible to the user\n-- Note: This doesn't affect recordings through external apps or visibility to other in-game cameras\n\n- Added DuplicateComponent node (requested by @colin.cat, issue #7605)\n- Added DestroyComponent node\n\n- Added `-ForceSteamLink` as an argument you can add to your startup flags to force-enable the SteamLink even if a supported headset isn't detected (requested by @bluecyro, @spexcat and @karasutengu, issue #6174, implemented by @BlueCyro)\n-- This is especially useful for those running alternative VR runtimes that may not report the headset model identically to SteamVR.\n\n[h2]Optimizations:[/h2]\n- Removed remaining instances of ConfigureAwait(false) in FrooxEngine to better utilize runtime async\n\n[h2]Fixes:[/h2]\n- Fix custom video players causing recorded videos getting stuck at origin instead of spawning in front of the user\n- Use AMF for AMD cards on Windows, fixing broken HW encoding (reported by @eth0fox, issue #7535)\n- Fixed custom video players breaking saving of recorded videos (reported by @GreyFoxen, @shadowpanther, @Nooooooah820, @silly_tomtam, issue #7548)",
+      "feedlabel": "Community Announcements",
+      "date": 1796081033,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 2519830,
+      "date_formatted": "2026-11-30T23:23:53Z"
+    },
     {
       "gid": "1850460852987385",
       "title": "2026.11.26.1331 - Fixed folders with Unicode not opening, renderer crash fix",
@@ -2733,5 +2747,5 @@
       "date_formatted": "2024-06-11T00:02:19Z"
     }
   ],
-  "last_updated": "2026-11-29T00:06:21.285630Z"
+  "last_updated": "2026-12-01T05:11:25.837279Z"
 }

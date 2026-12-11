@@ -1,7 +1,21 @@
 {
   "appid": 2519830,
-  "count": 196,
+  "count": 197,
   "newsitems": [
+    {
+      "gid": "1851729137116577",
+      "title": "2026.12.10.1382 - StrikePose rigid bones, render/video texture sampling and more",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137116577",
+      "is_external_url": true,
+      "author": "Frooxius",
+      "contents": "Hello everyone!\n\nI got big update for you with a whole bunch of goodies!\n\nFirst, there's another building block for StrikePose - our in-house IK system, adding support for rigid bones - those are bone splits that should not move relative to each other. You can use this in your FABRIK chains and it'll be used internally for the new BipedIK.\n\nYou can now also sample render & video texture colors pretty efficiently! This is build on top of the GPU async readback and will automatically pool multiple samples of the same texture. You can use this to expose video-encoded data to ProtoFlux, create systems that react to lighting in the scene or video.\n\nThere's a pretty big optimization too - the NuGet version of LZMA library we're using was found to be published in Debug mode. We instead ship our own (plus a bit newer version), which should drastically speed up loading and saving of some assets.\n\nThere's also fixes to dynamic variables from @probableprime, fixing up a number of issues! \n\nPlus we got some more community contributions, thanks to Xyhieqkiwa some cases of the renderer crashing have been fixed now.\n\nThere's more in the queue to come too!\n\n[h2]New Features:[/h2]\n- Added \"IsRigid\" toggle for FABRIK bones to preserve rigidity of multi-bone splits during the solve\n    - When enabled on bones that split into two or more bones, the relative positioning and rotations of the bone split will be preserved, ensuring that the split behaves as one rigid unit\n    - The solver will compute orientation twist from effectors pulling on the rigid segment - e.g. pulling one end of the split chain will impart rotation to the chain to solve naturally. Rotations should also be propagated properly through the rest of the chain after rigid split\n    - Effector chain twists are also propagated and will affect the final orientation of the rigid segment\n    - This is another building block necessary for the Biped IK solver (e.g. shoulders & hips)\n\n- Added RealtimeTextureColorSampler (under Rendering) (issue #7629, Froox creative day feature)\n     - This allows sampling colors from Render & Video textures with relative efficiency\n     - You can specify the UV coordinate for sampling. Top left corner of texture is coordinate [0; 0]\n     - Async GPU readbacks are used for efficiency - the value will likely lag slightly, depending on load\n     - Sampling multiple points on the same texture is efficient - the sampling is batched, so texture is read back only once\n     - Texture resolution matters - if you don't need high resolution, use a lower resolution texture\n\n- Added CreateSlot ProtoFlux node to create new empty slots (requested by @baxterottoman, issue #808)\n    - Can provide Parent (defaults to RootSlot) and Name (defaults to name of parent + \" - Child\" suffix)\n    - Outputs NewSlot\n\n- Added additional resolution settings for video recording (requested by @scrongbongle, @dustysprinkles, issue #7618)\n-- 360p, 240p and 144p were added\n\n[h2]Optimizations:[/h2]\n- Replaced LZMA SDK NuGet with a built-in copy in Elements.Core (issue #7609)\n     - This should drastically improve loading/saving time of any LZMA compressed assets\n     - The popular LZMA SDK on NuGet is built in Debug mode and not maintained\n\n[h2]Security:[/h2]\n- Updated NuGet packages to latest versions\n-- This fixes some vulnerabilities in our dependencies\n\n[h2]Tweaks:[/h2]\n- Set last queue time on Asset Variants as well as Metadata Generations (implemented by @probableprime )\n    - Designed to allow easier tracking of failures\n\n[h2]Locale:[/h2]\n- Merged Chinese locale update by @modimobeikete\n- Merged English locale fix by @muppeq \n- Merged German locale update by @muppeq \n- Merged Czech locale update by @vasterak\n\n[h2]Fixes:[/h2]\n- Fix freshly created dynamic reference variables not being able to be read immediately (reported by @mpmxyz, issue #1394, fixed by @probableprime)\n- Enable CreateDynamicObjectVariable to create variables of type Type (reported by @mpmxyz, issue #1254, fixed by @probableprime)\n- Fixed renderer crash when changing depth of render texture related to Render Material Override (reported by @dustysprinkles, @unskilledwolf, @reddneko, @thejebforge, issue #5460, fix contributed by Xyhieqkiwa)\n- Fixed renderer crash after re-equipping avatar in some cases (reported by @officialxau, blhsrwznrghfzpr, issue #5671, fix contributed by Xyhieqkiwa)\n- Fixed renderer crash when cameras are freshes with decoupled renderer (reported by @thejebforge, @uruloke, issue #6428, fix contributed by Xyhieqkiwa)\n\n[h2][Renderite 1.5.0][/h2]\nWARNING: This is an IPC breaking change update! Custom renderers will need to be updated\n\n- fix: Don't leak the Camera render context out of camera rendering by @xyhieqkiwa in #45\n- Chore#: implement the new trusted publishing by @j4lc in #47\n- Generalize texture readback by @Frooxius in #46",
+      "feedlabel": "Community Announcements",
+      "date": 1796944930,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 2519830,
+      "date_formatted": "2026-12-10T23:22:10Z"
+    },
     {
       "gid": "1850460853001068",
       "title": "2026.11.30.1384 - Video privacy, vertical videos, Snapper multi-item support",
@@ -2747,5 +2761,5 @@
       "date_formatted": "2024-06-11T00:02:19Z"
     }
   ],
-  "last_updated": "2026-12-09T02:26:03.263358Z"
+  "last_updated": "2026-12-11T01:28:45.720754Z"
 }

@@ -1,7 +1,21 @@
 {
   "appid": 2519830,
-  "count": 197,
+  "count": 198,
   "newsitems": [
+    {
+      "gid": "1851729137117882",
+      "title": "2026.12.11.348 - Video Texture sampling bugfixes",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137117882",
+      "is_external_url": true,
+      "author": "Frooxius",
+      "contents": "Hey everyone!\n\nSome hotfixes for the realtime texture sampling! This mostly fixes weird logspam with some videos, plus a few other edge-cases I found while dignosing this.\n\nCompatible with current, but if you don't update your Player.log might be slightly chonky. \n\n[h2]Fixes:[/h2]\n-  Fixed crash when using RealtimeTextureSampler with a VideoTexture that has audio only data\n- Fixed Linux failing to use Unity Native playback engine for locally imported files in some cases where it could be\n- Fixed videos failing to load when hardlink creation fails\n-- This happens to improve compatibility with Unity Native playback engine\n- Fixed logspam when sampling colors from certain videos (reported by @bluecyro, issue #7664)",
+      "feedlabel": "Community Announcements",
+      "date": 1796968779,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 2519830,
+      "date_formatted": "2026-12-11T05:59:39Z"
+    },
     {
       "gid": "1851729137116577",
       "title": "2026.12.10.1382 - StrikePose rigid bones, render/video texture sampling and more",
@@ -2761,5 +2775,5 @@
       "date_formatted": "2024-06-11T00:02:19Z"
     }
   ],
-  "last_updated": "2026-12-11T01:28:45.720754Z"
+  "last_updated": "2026-12-11T11:12:53.332457Z"
 }

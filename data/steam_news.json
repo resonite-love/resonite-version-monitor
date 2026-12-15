@@ -1,7 +1,21 @@
 {
   "appid": 2519830,
-  "count": 198,
+  "count": 199,
   "newsitems": [
+    {
+      "gid": "1851729137131326",
+      "title": "2026.12.14.1415 - Massive RAM usage reduction, easier finger photo gesture",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137131326",
+      "is_external_url": true,
+      "author": "Frooxius",
+      "contents": "Hello everyone!\n\nI got relatively small build for you today, but with two pretty big changes!\n\nFirst, the finger photo/video gesture is now much easier to trigger! I might still do some more tweaking, but overall the feedback is quite positive.\n\nThe second is a relatively small (change-wise) optimization, but one that will massively reduce RAM usage, by using sparse storage for blendshapes in-memory. This optimization should easily reduce memory usage in large populated world by several GB, with no change in functionality!\n\nThis might take a little bit to take effect, as the more efficient versions of the meshes get computed.\n\n[h2]Tweaks:[/h2]\n- Reworked finger photo/video gesture logic to be easier and more reliable to trigger (issue #7666, picked as Froox creative day issue)\n\n[h2]Optimizations:[/h2]\n- Added support for sparse blendshape data storage in memory (issue #7631)\n     - This only stores blendshape data for parts of the mesh actually affected by the blendshape\n     - From testing, for typical modern avatars, this reduces the amount of data to 6-2 % of the original amount\n     - In large populated worlds, this will save several GB of RAM, providing massive boost\n- Added support for sparse blendshape variants of existing old meshes\n     - This will automatically generate variant for old meshes with sparse blendshape storage\n     - As more meshes have variants generated, this will help reduce RAM usage in populated sessions",
+      "feedlabel": "Community Announcements",
+      "date": 1797292155,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 2519830,
+      "date_formatted": "2026-12-14T23:49:15Z"
+    },
     {
       "gid": "1851729137117882",
       "title": "2026.12.11.348 - Video Texture sampling bugfixes",
@@ -2775,5 +2789,5 @@
       "date_formatted": "2024-06-11T00:02:19Z"
     }
   ],
-  "last_updated": "2026-12-12T19:54:17.175901Z"
+  "last_updated": "2026-12-15T04:59:04.435868Z"
 }

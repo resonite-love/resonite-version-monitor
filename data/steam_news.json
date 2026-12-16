@@ -1,7 +1,21 @@
 {
   "appid": 2519830,
-  "count": 199,
+  "count": 200,
   "newsitems": [
+    {
+      "gid": "1852363463726430",
+      "title": "2026.12.16.1208 - Fixed normals & tangents for sparse blendshapes",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726430",
+      "is_external_url": true,
+      "author": "Frooxius",
+      "contents": "Hello everyone!\n\nGot a small patch for a regression caused by the sparse blendshape optimization.\n\nCompatible with current, but update recommended.\n\n[h2]Fixes:[/h2]\n- Fixed regression for blendshape normals & tangents for sparse meshes (reported by @modernballoonie, issue #7684)\n    - Mesh variants are being regenerated, so you should see this fixed soon\n    - If you imported mesh with the change, it'll need to be reimported",
+      "feedlabel": "Community Announcements",
+      "date": 1797453848,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 2519830,
+      "date_formatted": "2026-12-16T20:44:08Z"
+    },
     {
       "gid": "1851729137131326",
       "title": "2026.12.14.1415 - Massive RAM usage reduction, easier finger photo gesture",
@@ -2789,5 +2803,5 @@
       "date_formatted": "2024-06-11T00:02:19Z"
     }
   ],
-  "last_updated": "2026-12-15T11:13:10.340824Z"
+  "last_updated": "2026-12-16T22:10:03.425978Z"
 }

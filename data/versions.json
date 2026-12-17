@@ -829,6 +829,11 @@
       "manifestId": "1363361390312342567",
       "timestamp": "2026-12-16T23:01:14.385589Z",
       "gameVersion": "2026.12.16.1208"
+    },
+    {
+      "manifestId": "1722182654584761148",
+      "timestamp": "2026-12-17T20:44:41.951513Z",
+      "gameVersion": null
     }
   ],
   "prerelease": [
@@ -2553,6 +2558,11 @@
       "manifestId": "1363361390312342567",
       "timestamp": "2026-12-16T23:01:14.385589Z",
       "gameVersion": "2026.12.16.1208"
+    },
+    {
+      "manifestId": "1722182654584761148",
+      "timestamp": "2026-12-17T20:44:41.951513Z",
+      "gameVersion": null
     }
   ],
   "headless": [
@@ -3060,6 +3070,11 @@
       "manifestId": "4356770157797742558",
       "timestamp": "2026-12-16T23:01:14.385589Z",
       "gameVersion": "2026.12.16.1208"
+    },
+    {
+      "manifestId": "1107977262488572270",
+      "timestamp": "2026-12-17T20:44:41.951513Z",
+      "gameVersion": null
     }
   ],
   "pre-splittening": [

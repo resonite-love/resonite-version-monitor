@@ -1,7 +1,21 @@
 {
   "appid": 2519830,
-  "count": 201,
+  "count": 202,
   "newsitems": [
+    {
+      "gid": "1852363463760772",
+      "title": "2026.12.24.1224 - Experimental native Steam Frame support",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463760772",
+      "is_external_url": true,
+      "author": "Frooxius",
+      "contents": "Hello everyone and happy Christmas!\n\nI got a little present of an update for you! (and don't worry, this was not worked on today x3 ). If you got your Steam Frame (or perhaps are getting one as a present soon) - you can now run Resonite on it natively!\n\nThanks to our multi-process architecture, this was pretty simple change - the build now detects when it's running under FEX and escapes it to run the main engine process as Linux ARM native .NET 11!\n\nCurrently the support is considered experimental - it's more or less the same client on PCVR and lets you load PCVR content. Steam Frame has a lot less compute power, so this will not run as fast - but many worlds are surprisingly usable! So feel free to experiment and play with this!\n\nFor serious play, PCVR streaming is still strongly recommended, but if this is your only option, you should be able to play as long as you generally stick to smaller sessions.\n\nTo really optimize for Steam Frame, we'll likely need to switch a renderer to more efficient one that also runs natively. There's some other things that needs to be done - fixes, tweaks, making some non-functional things work.\n\nBut hopefully this is a good start and a fun toy to play with!\n\nOh also the build is compatible with current, so don't need to update if you don't care about this, but there's also a bugfix, so you should when you can!\n\n[h2]New Features:[/h2]\n- Added initial experimental support for running Resonite natively on the Steam Frame (issue #7710)\n     - Note: Initial launch might take a bit longer as .NET 11 for ARM will be installed in the background\n     - Main engine runs as native Linux ARM .NET process\n     - Renderer remains under Proton + FEX emulation\n     - Due to mobile hardware, you have much less headroom than on powerful PC - you might experience crashes or completely unusable performance in more demanding sessions - use at your own risk! In the future we'll likely introduce content separatation based on hardware capabilities\n     - Known issues: Some things don't work properly yet and need ARM binaries or additional work (e.g. video recording, face tracking, etc.)\n     - Graphical settings should be initialized to low defaults on the Steam Frame to reduce the renderer usage automatically\n\n[h2]Fixes:[/h2]\n- Fixed API requests leaking connections when a request was retried, which could cause API requests to time out until the client was restarted (based on research by @baru14, issue #6386, fixed by @probableprime)\n- Fixed potential crashing under heavy load due to watchdog heartbeat being stalled for too long",
+      "feedlabel": "Community Announcements",
+      "date": 1798144977,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 2519830,
+      "date_formatted": "2026-12-24T20:42:57Z"
+    },
     {
       "gid": "1852363463733377",
       "title": "2026.12.17.1160 - Introducing generative AI policy & granular tagging",
@@ -2817,5 +2831,5 @@
       "date_formatted": "2024-06-11T00:02:19Z"
     }
   ],
-  "last_updated": "2026-12-24T08:42:03.563618Z"
+  "last_updated": "2026-12-24T21:16:16.088930Z"
 }
